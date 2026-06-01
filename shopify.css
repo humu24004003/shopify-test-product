@@ -1,0 +1,533 @@
+body {
+
+
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #21042c;
+    font-family: Arial, sans-serif;
+}
+
+
+/* shared styles */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.btn {
+    position: relative;
+    padding: 15px 40px;
+    font-size: 18px;
+    color: rgb(204, 2, 255);
+    background: #111;
+    border: 2px solid #ff00ff;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* glow effect */
+.btn:hover {
+    cursor: url("magic-wand2.png") 0 0, pointer;
+    box-shadow: 0 0 10px #ff00ff,
+        0 0 20px #ff00ff,
+        0 0 40px #00ffff;
+    transform: scale(1.05);
+}
+
+/* shimmer / wand light */
+.btn::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -75%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, 0.6),
+            transparent);
+    transform: rotate(25deg);
+}
+
+/* animation */
+.btn:hover::before {
+    animation: shine 0.8s linear;
+}
+
+@keyframes shine {
+    from {
+        left: -75%;
+    }
+
+    to {
+        left: 130%;
+    }
+}
+
+
+
+
+/*header-styles*/
+header {
+    width: 100%;
+    margin-bottom: 0px;
+
+}
+
+.shop-head {
+    background-color: #948f8f;
+    background: linear-gradient(to right, rgb(31, 1, 29), rgb(166, 140, 168));
+
+
+}
+
+.shop-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    margin: 0;
+}
+
+.shop-logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+
+}
+
+.W {
+    color: rgb(176, 5, 233)
+}
+
+.shop-menu {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+
+}
+
+.menu-item {
+    font-size: 20px;
+    font-weight: bold;
+
+    gap: 20px;
+}
+
+.shop-banner {
+    background-image: url("piink\ back.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+
+    align-items: center;
+
+
+    width: 100%;
+    height: 100vh;
+    justify-content: flex-start;
+    padding: 0 80px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 5rem;
+    color: white;
+    line-height: 1.1;
+}
+
+.sp {
+    color: #ff5da2;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 1.2rem;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+
+
+
+
+.Shop-welcome {
+    font-size: 40px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.Shop-description {
+    font-size: 20px;
+    color: #fff;
+}
+
+
+
+
+/* shop-produts */
+.shop-products {
+    background-color: #21042c;
+    margin-top: 0px;
+    background: linear-gradient(to right, rgb(31, 1, 29), rgb(88, 5, 94));
+
+}
+
+.card-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+
+    background-color: #2b0127;
+    box-shadow: 0 4px 8px rgba(161, 133, 133, 0.2);
+}
+
+
+.card {
+    background-color: rgb(173, 5, 103);
+    background: linear-gradient(to right, rgb(221, 7, 157), rgb(55, 10, 58));
+
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+
+    border-radius: 8px;
+    display: block;
+}
+
+/*about us */
+.about-brand {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    background: #d8bfe0;
+    background: linear-gradient(to right, rgb(31, 1, 29), rgb(166, 140, 168));
+
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.about-content {
+    flex: 1;
+
+}
+
+
+.about-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.about-content p {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* reviews style */
+
+.reviews-stars-pic {
+
+    background-color: #21042c;
+    background: linear-gradient(to right, rgb(31, 1, 29), rgb(88, 5, 94));
+}
+
+.reviews-container {
+
+
+    margin: 50px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+
+    background-color: #2b0127;
+    box-shadow: 0 4px 8px rgba(161, 133, 133, 0.2);
+}
+
+.review-card {
+    background-color: rgb(173, 5, 103);
+    background: linear-gradient(to right, rgb(221, 7, 157), rgb(55, 10, 58));
+
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.review-card img {
+    width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 50%;
+
+}
+
+.review-content {
+    text-align: left;
+    padding: 10px;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.img-star {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.checked {
+    color: rgb(255, 251, 0);
+}
+
+.review-name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/*footer styles */
+.email-newsletter {
+    background-color: #21042c;
+    background: linear-gradient(to right, rgb(31, 1, 29), rgb(88, 5, 94));
+    padding: 40px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.email-newsletter h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.email-newsletter p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.newsletter-form input[type="email"] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+}
+
+.fotap {
+    color: #ff00ff;
+    font-size: 14px;
+}
+
+
+/* responsive -styles */
+
+/* for mobile */
+@media (max-width: 768px) {
+    .shop-head {
+        width: 100%;
+    }
+
+    .shop-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .shop-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .shop-banner {
+        height: 400px;
+        padding-left: 20px;
+    }
+
+    .shop-banner {
+        background-image: url("piink\ back.png");
+        width: 100%;
+
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        display: flex;
+        flex-direction: column;
+
+        /* vertical center */
+        align-items: center;
+        /* left side */
+        padding-left: 20px;
+        /* text spacing */
+    }
+
+    .hero-content {
+        max-width: 350px;
+        margin-left: 20px;
+    }
+
+    .shop-greet {
+        margin-top: 50px;
+        margin-left: 20px;
+    }
+
+    .Shop-welcome {
+        font-size: 30px;
+    }
+
+    .Shop-description {
+        font-size: 16px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* for tablet */
+@media (min-width:769px) and (max-width: 980px) {
+    .shop-head {
+        width: 100%;
+    }
+
+    .shop-nav {
+
+        padding: 10px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .shop-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .shop-banner {
+
+        padding-left: 10px;
+    }
+
+    .shop-greet {
+        margin-top: 30px;
+        margin-left: 10px;
+    }
+
+    .Shop-welcome {
+        font-size: 24px;
+    }
+
+    .Shop-description {
+        font-size: 14px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* for desktop */
+@media (min-width: 981px) {
+    .shop-head {
+        width: 100%;
+    }
+
+    .shop-nav {
+        flex-direction: row;
+        align-items: center;
+        padding: 20px;
+
+    }
+
+    .shop-menu {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .shop-banner {
+
+        padding-left: 80px;
+    }
+
+    .shop-greet {
+        margin-top: 150px;
+        margin-left: 700px;
+    }
+
+    .Shop-welcome {
+        font-size: 40px;
+    }
+
+    .Shop-description {
+        font-size: 20px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
